@@ -1,0 +1,13 @@
+name: THE-INFINIT-ADMIN
+version: 1.0.0
+main: com.infinit.admin.InfinitAdmin
+api-version: '1.21'
+author: INFINIT SMP
+commands:
+  icadmin:
+    description: Administração da moeda IC
+    usage: /icadmin <give|take|set|help>
+    aliases: [ica]
+permissions:
+  infinitadmin.use:
+    default: op

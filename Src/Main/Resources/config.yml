@@ -1,1 +1,7 @@
-
+# Configure com os comandos REAIS aceitos pelo THE-INFINIT-MARKET.
+# Placeholders: {player} e {amount}
+# Exemplo ilustrativo: give-command: "ic give {player} {amount}"
+# Deixe vazio até confirmar a sintaxe para evitar alterações incorretas.
+give-command: ""
+take-command: ""
+set-command: ""
